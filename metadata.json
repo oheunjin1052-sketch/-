@@ -1,0 +1,6 @@
+{
+  "name": "Vivid Journeys",
+  "description": "An evocative, cinematic travel photography and visual journey journal featuring immersive dark minimalism, curated memories, and photo narratives.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
